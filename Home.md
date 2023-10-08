@@ -3,4 +3,5 @@
  Bienvenue sur le wiki de Minotaure
 </h1>
 
+[Test]
 
