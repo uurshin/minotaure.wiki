@@ -19,7 +19,7 @@ Ces jauges sont influencées par les tags obtenus par le personnage, voir Tags.
 
 Les caractéristiques fonctionnent de la même façon que dans la plupart des jeux de rôle. Quand vous créez une partie, deux caractéristiques sont créées : physique et mental.
 Tous les personnages possèdent ces caractéristiques à leur création, avec un nombre de points de départ de **10 + un nombre aléatoire entre -9 et +9**. Le total des caractéristiques d'un personnage à sa création est toujours de **10 x le nombre de caractéristiques**, pour garantir le même total de points à tous les participants.
-Ces tirages sont influencés par les tags obtenus par le personnage, voir [[Tags]](#tags).
+Ces tirages sont influencés par les tags obtenus par le personnage, voir [Tags](#tags).
 
 ### Tags
 
