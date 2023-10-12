@@ -20,3 +20,5 @@ Les épreuves et les sondages pourront avoir, en plus de leurs conséquences sur
 Vous voulez [[utiliser]] l'application Minotaure ?
 
 Vous voulez [[contribuer]] aux futures versions de Minotaure ?
+
+Quelles sont les [[différences avec Minotaure PHP]] ?
