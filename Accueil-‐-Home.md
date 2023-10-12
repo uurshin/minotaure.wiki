@@ -3,7 +3,7 @@
  Bienvenue sur le wiki de Minotaure
 </h1>
 
-Minotaure est un outil vous aidant à animer une aventure pour plusieurs dizaines ou centaines de personnes. Ses mécanismes sont en partie empruntées au jeu de rôle classique mais appliquées à une population plus large. Minotaure s'inspire du fonctionnement d'un outil plus ancien créé par [FibreTigre](https://www.fibretigre.com/) sous le nom ATRPG.
+Minotaure est un outil vous aidant à animer une aventure pour plusieurs dizaines ou centaines de personnes. Ses mécanismes sont en partie empruntées au jeu de rôle classique mais appliquées à une population plus large.
 
 L'application est à utiliser en complément d'une application de streaming vidéo et d'un système de messagerie instantané (Twitch, Discord, etc.) Chaque personne rejoignant votre partie disposera d'une fiche de personnage minimaliste.
 
@@ -18,3 +18,5 @@ Les épreuves et les sondages pourront avoir, en plus de leurs conséquences sur
 [[Utiliser Minotaure]]
 
 [[Aider à développer Minotaure]]
+
+Minotaure s'inspire du fonctionnement d'un outil plus ancien créé par [FibreTigre](https://www.fibretigre.com/) sous le nom ATRPG, qui avait été repris en développement Open Source sous le nom Minotaure par la suite et a été renommé Minotaure PHP à la sortie de cette versino. Vous pouvez découvrir les [[différences entre Minotaure et Minotaure PHP]].
