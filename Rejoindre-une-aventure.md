@@ -1,0 +1,1 @@
+Vous pouvez rejoindre les aventures créées par d'autres.
