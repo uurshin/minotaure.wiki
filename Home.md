@@ -17,7 +17,9 @@ Les épreuves et les sondages pourront avoir, en plus de leurs conséquences sur
 
 ## En savoir plus
 
-Vous voulez [[utiliser]] l'application Minotaure ?
+Vous voulez [[raconter une aventure]] avec l'application Minotaure ?
+
+Vous voulez [[rejoindre une aventure]] créée par d'autres ?
 
 Vous voulez [[contribuer]] aux futures versions de Minotaure ?
 
