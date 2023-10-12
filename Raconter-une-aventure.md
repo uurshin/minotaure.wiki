@@ -64,6 +64,26 @@ Vous pouvez également recherche un personnage par son nom.
 
 ### Épreuves
 
+Vous pouvez déclencher l'équivalent de tirages de dés qui entraineront pour chaque personnage concerné de conséquences selon la réussite ou l'échec.
 
+Une épreuve a toujours : 
+* une caractéristique
+* des cibles (tout le monde, ou certains tags, ou les personnages dernièrement tirés au sort)
+* une difficulté allant de -8 à +8
+* des conséquences optionnelles : gain/perte de points dans des jauges ou des caractéristiques, gain ou perte d'un tag.
+
+Pour chaque personnage ciblé; un dé à 20 face virtuel est lancé, auquel est ajoutée la difficulté. Si le score est inférieur ou égal à la caractéristique du personnage, l'épreuve est une réussite, sinon c'est un échec.
+
+Après l'épreuve, vous êtes automatiquement redirigé vers [l'écran des personnages](#personnages) et pouvez visualiser facilement qui a réussi / échoué ainsi que le pourcentage de réussite total.
 
 ### Sondages
+
+Vous pouvez déclencher un sondage qui vous permettra de savoir dans quel sens faire évoluer l'aventure.
+
+Chaque sondage est constitué : 
+- de cibles : tous les personnages, ou certains tags seulement, ou même uniquement les personnages tirés au sort lors du [dernier tirage](#tirages).
+- d'une question
+- d'un nombre illimité de réponses possibles, qui peuvent être associées en option à un tag. Associer un tag à une réponse possible permet à chacun de choisir une option et d'obtenir directement des conséquences, comme par exemple fuir un combat (= obtenir le tag "Fuyard"). Vous pouvez ensuite par exemple réutiliser ce tag pour leur faire passer spécifiquement des épreuves.
+
+### Tirages
+
