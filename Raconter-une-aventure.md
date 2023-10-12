@@ -1,5 +1,23 @@
 Vous souhaitez utiliser Minotaure comme outil pour raconter une **aventure interactive** ? Suivez le guide !
 
+## Installer Minotaure
+
+### Sur un hébergement en ligne
+
+Ce fichier est prévu pour être utilisé de 2 façons, au choix :
+
+Placez le fichier [index.html](https://github.com/uurshin/minotaure/releases/latest/download/index.html) sur votre hébergement de manière à ce qu'il puisse être visité par les participants.
+L'intérêt principal réside dans : 
+* l'utilisation de votre nom de domaine
+* une invitation facile à la partie (après avoir lancé la partie, un lien d'invitation vous sera proposé qui emmènera directement les participants sur la partie sans avoir besoin d'installer quoi que ce soit de leur côté).
+
+Vous pouvez utiliser un hébergement gratuit comme par exemple : https://tiiny.host/
+Vous pouvez également utiliser à tout moment le [site de démo](https://uurshin.github.io/minotaure) (totalement fonctionnel pour une vraie partie).
+
+### Sur votre ordinateur
+
+Vous pouvez également simplement cliquer sur le fichier [index.html](https://github.com/uurshin/minotaure/releases/latest/download/index.html) qui s'ouvrira votre navigateur. Cette méthode ne nécessite aucune connaissance technique mais ne fonctionne pas sur certains navigateurs mobile. Les participants doivent **tous avoir le fichier** pour entrer vos identifiantd de partie à la main, ou utiliser une installation de Minotaure hébergée quelque part avec la même version (**impérativement**).
+
 ## Créer une partie
 
 1. Dans le menu principal, cliquez sur créer une partie.
@@ -87,3 +105,11 @@ Chaque sondage est constitué :
 
 ### Tirages
 
+Les tirages au sort vous permettent de sélectionner un nombre de personnages de votre choix au hasard : 
+- soit parmi tout les personnages
+- soit parmi les personnages ayant au moins un des tags de votre choix
+- soit parmi les personnages ayant tous les tags de votre choix
+
+Vous pouvez appliquer directement des effets aux personnages tirés au sort (bonus/malus dans une jauge ou une caractéristique, ou ajout/retrait d'un tag).
+
+Vous pouvez également utiliser la sélection de personnages issue de ce sondage pour leur faire subir une épreuve ou leur envoyer un sondage spécifique.
