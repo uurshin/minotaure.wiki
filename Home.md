@@ -15,8 +15,10 @@ Vous pourrez aussi leur faire passer des épreuves (similaire à des jets de dé
 
 Les épreuves et les sondages pourront avoir, en plus de leurs conséquences sur l'aventure, des conséquences sur les fiches des personnages (ajout / suppression de tags, modification de caractéristiques et/ou de jauges).
 
-[[Utiliser]] l'application Minotaure
+## En savoir plus
 
-[[Contribuer]] aux futures versions de Minotaure
+Vous voulez [[utiliser]] l'application Minotaure ?
+
+Vous voulez [[contribuer]] aux futures versions de Minotaure ?
 
 Minotaure s'inspire du fonctionnement d'un outil plus ancien créé par [FibreTigre](https://www.fibretigre.com/) sous le nom ATRPG, qui avait été repris en développement Open Source sous le nom Minotaure par la suite et a été renommé Minotaure PHP à la sortie de cette versino. Vous pouvez découvrir les [[différences entre Minotaure et Minotaure PHP]].
