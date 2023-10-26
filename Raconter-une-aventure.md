@@ -16,7 +16,7 @@ Vous pouvez également utiliser à tout moment le [site de démo](https://uurshi
 
 ### Sur votre ordinateur
 
-Vous pouvez également simplement cliquer sur le fichier [index.html](https://github.com/uurshin/minotaure/releases/latest/download/index.html) qui s'ouvrira votre navigateur. Cette méthode ne nécessite aucune connaissance technique mais ne fonctionne pas sur certains navigateurs mobile. Les participants doivent **tous avoir le fichier** pour entrer vos identifiantd de partie à la main, ou utiliser une installation de Minotaure hébergée quelque part avec la même version (**impérativement**).
+Vous pouvez également simplement cliquer sur le fichier [index.html](https://github.com/uurshin/minotaure/releases/latest/download/index.html) qui s'ouvrira votre navigateur. Cette méthode ne nécessite aucune connaissance technique mais ne fonctionne pas sur certains navigateurs mobile. Les participants doivent **tous avoir le fichier** pour entrer vos identifiants de partie à la main, ou utiliser une installation de Minotaure hébergée quelque part avec la même version (**impérativement**).
 
 ## Créer une partie
 
