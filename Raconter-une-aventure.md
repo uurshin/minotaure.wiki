@@ -8,7 +8,7 @@ L'outil est prévu pour être utilisé de 2 façons, au choix :
 
 Placez le fichier [index.html](https://github.com/uurshin/minotaure/releases/latest/download/index.html) sur votre hébergement de manière à ce qu'il puisse être visité par les participants.
 L'intérêt principal réside dans : 
-* l'utilisation de votre nom de domaine
+* l'utilisation de votre propre nom de domaine (ex : superstreamer.fr)
 * une invitation facile à la partie (après avoir lancé la partie, un lien d'invitation vous sera proposé qui emmènera directement les participants sur la partie sans avoir besoin d'installer quoi que ce soit de leur côté).
 
 Vous pouvez utiliser un hébergement gratuit comme par exemple : https://tiiny.host/
