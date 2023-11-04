@@ -2,7 +2,7 @@ Vous souhaitez utiliser Minotaure comme outil pour raconter une **aventure inter
 
 ## Installer Minotaure
 
-Ce fichier est prévu pour être utilisé de 2 façons, au choix :
+L'outil est prévu pour être utilisé de 2 façons, au choix :
 
 ### Sur un hébergement en ligne
 
