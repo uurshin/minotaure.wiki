@@ -2,9 +2,9 @@ Vous souhaitez utiliser Minotaure comme outil pour raconter une **aventure inter
 
 ## Installer Minotaure
 
-### Sur un hébergement en ligne
-
 Ce fichier est prévu pour être utilisé de 2 façons, au choix :
+
+### Sur un hébergement en ligne
 
 Placez le fichier [index.html](https://github.com/uurshin/minotaure/releases/latest/download/index.html) sur votre hébergement de manière à ce qu'il puisse être visité par les participants.
 L'intérêt principal réside dans : 
